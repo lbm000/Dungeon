@@ -44,8 +44,8 @@ public class ELehreLevel extends DungeonLevel {
    *list of positions must be new availed. Only the first variable position(arr[0] of light machine ist correct.
    *The others have a fixed path still yet
    * */
-  private static final Point[] DOWN = {new Point(97, 50), new Point(50, 50), new Point(51, 4)};
-  private static final Point[] UP = {new Point(97, 142), new Point(50, 142), new Point(51, 188)};
+  private static final Point[] DOWN = {new Point(97, 2)};// ok
+  private static final Point[] UP = {new Point(97, 94)};
 
   private static final Random RANDOM = new Random();
 
@@ -78,23 +78,24 @@ public class ELehreLevel extends DungeonLevel {
 
     // start lamp
     LampFactory.createCorridorLampWithBattery(
-        new Point(120, 96),
+        new Point(120, 48),
         0.1f,
         9f,
         new BatteryItem(7f, 1f)); // start, will have already a battery
 
+
+    // First playable light machine of level
     Entity lamp1 =
         LampFactory.createMagneticFieldLamp(
-            new Point(96, 96),
+            new Point(96, 48),
             ratedCurrentValues.get(3),
             desiredVoltageValues.get(3),
             reversed); // first
-    PhoneFactory.create(new Point(118, 98), dialog_1, "items/elehre/rescue_team.png");
+    PhoneFactory.create(new Point(118, 50), dialog_1, "items/elehre/rescue_team.png");
 
-    // First playable light machine of level
     ELehreLightSourceComponent l1 = lamp1.fetch(ELehreLightSourceComponent.class).orElseThrow();
     NoticeBoardFactory.create(
-        new Point(95, 94),
+        new Point(95, 46),
         NoticeBoardFactory.Orientation.LEFT,
         String.format(
             "Lighting machine specifications%n%n%n"
@@ -105,9 +106,9 @@ public class ELehreLevel extends DungeonLevel {
             l1.resistance(), l1.ratedCurrent()),
         "items/elehre/miner_note_1.png");
 
-    PhoneFactory.create(new Point(99, 98), dialog_2, "items/elehre/rescue_team.png");
+    PhoneFactory.create(new Point(99, 50), dialog_2, "items/elehre/rescue_team.png");
 
-    // Second light machine of level
+    // Second playable light machine of level
 
     float machineCurrent = RANDOM.nextBoolean() ? 0.5f : 1.0f; // target current between 0.5 and 1
     float machineTargetResistance =
@@ -124,16 +125,16 @@ public class ELehreLevel extends DungeonLevel {
     Point telephonePosition;
     NoticeBoardFactory.Orientation orientation;
     if (reversed) {
-      lampBoxPosition = new Point(94f, 52f);
-      tableInfo2Position = new Point(95f, 53f);
+      lampBoxPosition = new Point(94f, 4f);
+      tableInfo2Position = new Point(95f, 5f);
       orientation = NoticeBoardFactory.Orientation.BOTTOM;
-      telephonePosition = new Point(93f, 52f);
+      telephonePosition = new Point(93f, 4f);
 
     } else {
-      lampBoxPosition = new Point(95f, 144f);
-      tableInfo2Position = new Point(94f, 141f);
+      lampBoxPosition = new Point(95f, 96f);
+      tableInfo2Position = new Point(94f, 93f);
       orientation = NoticeBoardFactory.Orientation.BOTTOM;
-      telephonePosition = new Point(94f, 144f); // ok
+      telephonePosition = new Point(94f, 96f); // ok
     }
     LampBoxFactory.create(lampBoxPosition);
     NoticeBoardFactory.create(
