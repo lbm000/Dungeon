@@ -170,7 +170,18 @@ public enum CharacterClass {
       0,
       0,
       0,
-      new Rectangle(0.7f, 0.7f, 0.45f, 0.1f));
+      new Rectangle(0.7f, 0.7f, 0.45f, 0.1f)),
+
+    ELEHRE_RESCUER(
+      "character/rescuer",
+      Vector2.of(5, 5),
+      1.2f,
+      200,
+      List.of(),
+      List.of(),
+      10,
+      0, 0, 0, 0,
+      new Rectangle(0.8f, 0.9f, 0.6f, 0.2f));
 
   private final IPath textures;
   private final Vector2 speed;

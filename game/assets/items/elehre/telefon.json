@@ -1,0 +1,14 @@
+{
+    "ringing": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 0, "y": 0, "rows": 1, "columns": 4 },
+        "framesPerSprite": 8, "scaleX": 1.0, "scaleY": 0, "isLooping": true, "centered": false
+    },
+    "offhook": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 0, "y": 48, "rows": 1, "columns": 1 },
+        "framesPerSprite": 10, "scaleX": 1.0, "scaleY": 0, "isLooping": false, "centered": false
+    },
+    "hanging": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 0, "y": 96, "rows": 1, "columns": 1 },
+        "framesPerSprite": 8, "scaleX": 1.0, "scaleY": 0, "isLooping": false, "centered": false
+    }
+}

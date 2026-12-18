@@ -286,6 +286,12 @@ tasks.register('runMorphCo', JavaExec) {
     classpath = sourceSets.main.runtimeClasspath
 }
 
+tasks.register('runElehre', JavaExec) {
+    group 'starter'
+    mainClass = 'rooms.elehre.ELehre'
+    classpath = sourceSets.main.runtimeClasspath
+}
+
 tasks.register('runMorphCoLevelEditor', JavaExec) {
     group 'starter'
     mainClass = 'rooms.morphco.MorphCo'

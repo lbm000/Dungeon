@@ -1,0 +1,182 @@
+{
+    "bright": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 0,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "medium": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 96,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "dim": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 192,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "off": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 288,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    },
+    "overload": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 384,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "empty": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 480,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    },
+    "bright_reversed": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 576,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "medium_reversed": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 672,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "dim_reversed": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 768,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "off_reversed": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 864,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    },
+    "overload_reversed": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 960,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "empty_reversed": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 96,
+            "x": 0,
+            "y": 1056,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    }
+}

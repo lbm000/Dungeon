@@ -1,0 +1,18 @@
+{
+    "wall_top": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 0, "y": 0, "rows": 1, "columns": 1 },
+        "framesPerSprite": 10, "scaleX": 1.25, "scaleY": 0, "isLooping": false, "centered": false
+    },
+    "wall_left": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 48, "y": 0, "rows": 1, "columns": 1 },
+        "framesPerSprite": 10, "scaleX": 1.25, "scaleY": 0, "isLooping": false, "centered": false
+    },
+    "wall_bottom": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 96, "y": 0, "rows": 1, "columns": 1 },
+        "framesPerSprite": 10, "scaleX": 1.25, "scaleY": 0, "isLooping": false, "centered": false
+    },
+    "wall_right": {
+        "config": { "spriteWidth": 48, "spriteHeight": 48, "x": 144, "y": 0, "rows": 1, "columns": 1 },
+        "framesPerSprite": 10, "scaleX": 1.25, "scaleY": 0, "isLooping": false, "centered": false
+    }
+}

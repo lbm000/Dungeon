@@ -60,5 +60,9 @@ public enum DesignLabel {
   SNOW_PATH,
 
   /** Grey paving with snowy joints as in SNOW_PATH, walls and doors as in KITA. */
-  KITA_GARDEN_DOOR;
+  KITA_GARDEN_DOOR,
+
+  /** A mine theme with rock walls and floor */
+  MINE;
+
 }
