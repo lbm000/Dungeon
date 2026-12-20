@@ -1,0 +1,32 @@
+{
+    "empty": {
+        "config": {
+            "spriteWidth": 48,
+            "spriteHeight": 48,
+            "x": 0,
+            "y": 0,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.125,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    },
+    "battery": {
+        "config": {
+            "spriteWidth": 48,
+            "spriteHeight": 48,
+            "x": 0,
+            "y": 48,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 5,
+        "scaleX": 1.125,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    }
+}

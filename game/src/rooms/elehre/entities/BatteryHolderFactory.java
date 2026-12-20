@@ -17,7 +17,7 @@ import rooms.elehre.items.BatteryItem;
 
 public class BatteryHolderFactory {
 
-  private static final String spriteWithoutBattery = "";
+  private static final String spritesheet = "items/elehre/battery_receiver_spritesheet.png";
 
   private BatteryHolderFactory() {};
 
@@ -26,7 +26,8 @@ public class BatteryHolderFactory {
     Entity batteryHolderEntity = new Entity("battery Holder");
     batteryHolderEntity.add(position);
 
-    DrawComponent dc = new DrawComponent(new SimpleIPath(spriteWithoutBattery));
+    DrawComponent dc = new DrawComponent(new SimpleIPath(spritesheet),"empty");
+    dc.stateMachine().addTransition("empty","battery","battery");
     batteryHolderEntity.add(dc);
 
     CollideComponent cc = new CollideComponent();
@@ -58,6 +59,7 @@ public class BatteryHolderFactory {
                   BatteryItem inserted = (BatteryItem) item;
                   batteryHolderComponent.setVoltage(inserted.voltage());
                   batteryHolderComponent.setCharge(inserted.usage());
+                  dc.sendSignal("battery");
                 }));
         interactor.add(ui);
       });
