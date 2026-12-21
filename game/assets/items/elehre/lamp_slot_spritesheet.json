@@ -1,0 +1,92 @@
+{
+    "empty": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 64,
+            "x": 0,
+            "y": 0,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    },
+    "off": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 64,
+            "x": 0,
+            "y": 64,
+            "rows": 1,
+            "columns": 1
+        },
+        "framesPerSprite": 10,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": false,
+        "centered": false
+    },
+    "dim": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 64,
+            "x": 0,
+            "y": 128,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "medium": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 64,
+            "x": 0,
+            "y": 192,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "bright": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 64,
+            "x": 0,
+            "y": 256,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    },
+    "overload": {
+        "config": {
+            "spriteWidth": 64,
+            "spriteHeight": 64,
+            "x": 0,
+            "y": 320,
+            "rows": 1,
+            "columns": 12
+        },
+        "framesPerSprite": 1,
+        "scaleX": 1.5,
+        "scaleY": 0,
+        "isLooping": true,
+        "centered": false
+    }
+}
