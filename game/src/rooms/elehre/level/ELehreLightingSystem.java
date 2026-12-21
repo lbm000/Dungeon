@@ -11,6 +11,7 @@ import engine.utils.Point;
 import feature.components.HealthComponent;
 import feature.health.Damage;
 import feature.health.DamageType;
+import rooms.elehre.circuit.LampComponent;
 
 public class ELehreLightingSystem extends System {
 
@@ -80,12 +81,36 @@ public class ELehreLightingSystem extends System {
           }
         });
 
+
+    // filter entities with LampComponent and get the ratio based on actual current divided by desired current
+    filteredEntityStream(LampComponent.class).forEach(
+      entity -> {
+        LampComponent lc =  entity.fetch(LampComponent.class).orElseThrow();
+        PositionComponent pos = entity.fetch(PositionComponent.class).orElseThrow();
+
+        // circuitSystem stores the current value, so we can get the ratio
+        float ratio = lc.ratio();
+
+        entity.fetch(DrawComponent.class).ifPresent(draw -> {
+          String state = brightnessState(ratio, false);          // false: LampComponent hasn't reversed
+          if (!draw.currentStateName().equals(state)) draw.sendSignal(state);
+        });
+
+        if (!lc.isOff()) {
+          float brightness = brightnessFromRatio(ratio);
+          float radius = Math.min(ratio, 1f) * MAX_RADIUS;
+          illuminateAround(pos.position(), radius, brightness);
+        }
+
+      }
+    );
+
     darkenEntities();
     checkHero();
   }
 
   private void darkenEntities() {
-    Game.levelEntities(java.util.Set.of(DrawComponent.class, PositionComponent.class))
+    Game.entities(java.util.Set.of(DrawComponent.class, PositionComponent.class))
         .forEach(entity -> {
           if (entity.fetch(engine.components.PlayerComponent.class).isPresent()) return;
 
