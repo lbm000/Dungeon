@@ -20,7 +20,7 @@ public class ELehreLightingSystem extends System {
   private static final float OVERLOAD_RATIO = 1.3f;
   private static final float BRIGHT_RATIO = 0.9f;
   private static final float MEDIUM_RATIO = 0.5f;
-  private static final float MAX_RADIUS = 58f;
+  private static final float MAX_RADIUS = 50f;
   private static final float OVERLOAD_DRAIN_MULTIPLIER = 5f;
 
   private static final float ANIM_SPEED = 1f / 36f;
