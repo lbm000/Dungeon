@@ -14,6 +14,7 @@ import feature.hud.dialogs.DialogContext;
 import feature.hud.dialogs.DialogContextKeys;
 import feature.hud.dialogs.DialogType;
 import feature.interaction.InteractionComponent;
+import rooms.elehre.circuit.CircuitSlotComponent;
 import rooms.elehre.circuit.LampComponent;
 import rooms.elehre.items.LampItem;
 
@@ -38,6 +39,10 @@ public final class LampSlotFactory {
     slot.add(draw);
 
     slot.add(new CollideComponent());
+
+    // Permanent marker ->  lets the CircuitSystem see this slot even while it is empty
+    // check if the lamp is there will happen with LampComponent in applyLamp-Method
+    slot.add(new CircuitSlotComponent());
 
     InventoryComponent socket = new InventoryComponent(1);
     slot.add(socket);

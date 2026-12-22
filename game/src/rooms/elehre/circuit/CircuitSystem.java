@@ -3,6 +3,8 @@ package rooms.elehre.circuit;
 import engine.Game;
 import engine.System;
 import engine.utils.logging.DungeonLogger;
+
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
 
@@ -26,12 +28,22 @@ public class CircuitSystem extends System {
             .orElse(null);
     if (source == null) return;
 
-    // Every lamp currently in the world, treated as a single series chain.
-    List<LampComponent> lamps =
-        filteredEntityStream(LampComponent.class)
-            .map(entity -> entity.fetch(LampComponent.class).orElseThrow())
-            .toList();
+    // Collect the lamp of every slot. A slot without a LampComponent is an empty gap.
+    List<LampComponent> lamps = new ArrayList<>();
+    boolean anyEmpty = false;
+    for (var entity : Game.entities(Set.of(CircuitSlotComponent.class)).toList()) {
+      LampComponent lamp = entity.fetch(LampComponent.class).orElse(null);
+      if (lamp == null) anyEmpty = true;
+      else lamps.add(lamp);
+    }
+    // in case of no lamp in slot...
     if (lamps.isEmpty()) return;
+
+    // Open circuit: a single empty slot breaks the series chain, no current flows anywhere.
+    if (anyEmpty) {
+      for (LampComponent lamp : lamps) lamp.current(0f);
+      return;
+    }
 
     float voltage = source.getVoltage();
 
@@ -41,7 +53,5 @@ public class CircuitSystem extends System {
     // Series: same current through all lamps.
     float current = rTotal > 0f ? voltage / rTotal : 0f;
     for (LampComponent lamp : lamps) lamp.current(current);
-
-
   }
 }
