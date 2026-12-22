@@ -11,6 +11,7 @@ import feature.components.Debugger;
 import feature.entities.CharacterClass;
 import feature.entities.EntityFactory;
 import feature.systems.*;
+import rooms.elehre.circuit.CircuitSystem;
 import rooms.elehre.level.ELehreLevel;
 import rooms.elehre.level.ELehreLightingSystem;
 
@@ -18,7 +19,7 @@ import java.io.IOException;
 
 public class ELehre {
 
-  private static final boolean DEBUG_MODE = false;
+  private static final boolean DEBUG_MODE = true;
   private static final int START_LEVEL = 0;
 
   public static void main(String[] args) {
@@ -67,6 +68,7 @@ public class ELehre {
     Game.add(new LeverSystem());
     Game.add(new PressurePlateSystem());
     Game.add(new IdleSoundSystem());
+    Game.add(new CircuitSystem());
     Game.add(new ELehreLightingSystem());
     if (DEBUG_MODE) Game.add(new Debugger());
   }
